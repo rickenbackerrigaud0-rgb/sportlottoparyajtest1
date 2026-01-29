@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<button class="btn-back" onclick="goBack()">⬅ Retour</button>
+
+
+  <meta charset="UTF-8">
+  <title>Dashboard - SportLotto Paryaj</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="checkAuth(); loadDashboard();">
+  <header class="dashboard-header">
+    <div class="logo-container">
+      <img src="logo.png" class="logo">
+      <h1 class="company-name">SportLotto Paryaj</h1>
+    </div>
+
+    <button class="logout" onclick="logout()">Déconnexion</button>
+  </header>
+
+  <main class="dashboard-main">
+    <div class="user-info">
+      <h2 id="title"></h2>
+      <button id="createBtn" onclick="createAccount()">Créer un compte</button>
+      <button onclick="viewAllHistory()" id="allHistoryBtn" style="display:none;">
+📊 Historique global
+</button>
+
+      <button id="resetBtn" onclick="resetPassword()">Réinitialiser mot de passe</button>
+      <button onclick="goTransaction()">Nouvelle Transaction</button>
+
+    </div>
+
+    <div class="filter">
+      <input type="date" id="from">
+      <input type="date" id="to">
+      <button onclick="filterTransactions()">Filtrer</button>
+ <div class="select-box">
+  <span>📂</span>
+  <select id="accountSelect" onchange="filterByAccount()">
+    <option value="">-- Choisir un compte --</option>
+  </select>
+</div>
+
+
+
+    </div>
+
+    <table class="transactions-table">
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>Note</th>
+          <th>Montant</th>
+          <th>Solde</th>
+
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </main>
+  
+  <tr> 
+</tr>
+ <div class="select-box">
+<span>💾<button id="exportDayBtn" onclick="exportToday()" style="display:none;"></span>
+ Sauvegarder transactions du jour
+</button>
+</div>
+
+
+  <script src="data.js"></script>
+ 
+
+  <script src="script.js"></script>
+</body>
+</html>

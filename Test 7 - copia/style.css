@@ -1,0 +1,224 @@
+/* Fonts modernes */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f5f6fa;
+}
+
+.login-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.logo-container {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.logo {
+  width: 420px;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.company-name {
+  font-size: 2.5em;
+  font-weight: 1000;
+  color: #e74c3c; /* Rouge */
+  letter-spacing: 2px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 300px;
+}
+
+.login-form input {
+  padding: 12px;
+  font-size: 1em;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.login-form button {
+  padding: 12px;
+  background: #3498db; /* Bleu */
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-form button:hover {
+  background: #2980b9;
+}
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: #e74c3c; /* Rouge */
+  color: white;
+}
+
+.dashboard-header .logo {
+  width: 60px;
+}
+
+.dashboard-main {
+  padding: 20px 30px;
+}
+
+.user-info {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.user-info h2 {
+  margin: 0;
+  color: #2c3e50;
+}
+
+.user-info button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  background: #3498db;
+  color: white;
+  transition: 0.3s;
+}
+
+.user-info button:hover {
+  background: #2980b9;
+}
+
+.filter {
+  margin-bottom: 20px;
+}
+
+.filter input, .filter button {
+  padding: 8px 12px;
+  margin-right: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.transactions-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.transactions-table th, .transactions-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.transactions-table th {
+  background: #3498db;
+  color: white;
+}
+
+.transactions-table tr:hover {
+  background: #f1f1f1;
+}
+
+.logout {
+  background: #2c3e50;
+  color: white;
+  border-radius: 6px;
+  padding: 10px 15px;
+  border: none;
+  cursor: pointer;
+}
+
+.logout:hover {
+  background: #1a252f;
+}
+
+
+.btn-back {
+  background: linear-gradient(135deg, #0d47a1, #1976d2);
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+
+.btn-back:hover {
+  transform: translateX(-3px);
+  background: linear-gradient(135deg, #1976d2, #0d47a1);
+}
+
+.btn-back {
+  background: linear-gradient(135deg, #0d47a1, #1976d2);
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+
+.btn-back:hover {
+  transform: translateX(-3px);
+  background: linear-gradient(135deg, #1976d2, #0d47a1);
+}
+
+#accountSelect {
+  width: 260px;
+  padding: 12px 18px;
+  border-radius: 30px;
+  border: 2px solid #1976d2;
+  background: white;
+  color: #0d47a1;
+  font-weight: 600;
+  font-size: 14px;
+  outline: none;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+}
+
+/* Focus */
+#accountSelect:focus {
+  border-color: #d32f2f;
+  box-shadow: 0 0 0 4px rgba(211,47,47,0.15);
+}
+
+/* Options */
+#accountSelect option {
+  padding: 10px;
+  font-weight: 500;
+}
+
+.select-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <h1><title>SPORTLOTTO Paryaj - Connexion</title></h1>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="login-container">
+    <div class="logo-container">
+      <img src="logo.png" alt="Logo" class="logo">
+      <h1 class="company-name">SPORTLOTTO Paryaj</h1>
+    </div>
+
+    <div class="login-form">
+      <input id="account" placeholder="Itilizatè">
+      <input id="password" type="password" placeholder="Kod Itilizatè">
+      <button onclick="login()">KONEKSYON</button>
+    </div>
+  </div>
+  <script>
+document.addEventListener("DOMContentLoaded", () => {
+  const accountInput = document.getElementById("account");
+  const passwordInput = document.getElementById("password");
+
+  // Quand l'utilisateur appuie sur Enter dans un input
+  [accountInput, passwordInput].forEach(input => {
+    input.addEventListener("keypress", (e) => {
+      if (e.key === "Enter") {
+        login();
+      }
+    });
+  });
+});
+</script>
+
+  <script src="data.js"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>

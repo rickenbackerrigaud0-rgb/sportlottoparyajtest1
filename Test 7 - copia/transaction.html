@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<button class="btn-back" onclick="goBack()">⬅ BAK</button>
+
+
+   <button onclick="logout()" class="logout">Dekoneksyon</button>
+
+  <body onload="checkAuth(); setupTransaction()">
+
+  <title>Transaction</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="setupTransaction()">
+
+<h2>-TRANZAKSYON-</h2>
+
+<label>Itilizatè </label>
+<input type="text" id="source" disabled>
+
+
+<div>
+<h3><label>AP</label></div></h3>
+<div class="radio">
+  <label><input type="radio" name="op" value="IN" checked> VOYE </label><div>
+  <label><input type="radio" name="op" value="OUT"> RESEVWA </label></div>
+</div>
+<div> 
+
+  <div>
+  </div>
+  <label>Itilizatè 2</label>
+<select id="destination"></select>
+</div>
+<div>------------------------------------------------</div>
+
+<label>Montant</label>
+<input type="number" id="amount" value="0">
+
+<label> Motif / Explication</label>
+<input type="text" id="note">
+
+<button onclick="registrar()">Enregistrer</button>
+<button id="printBtn" class="btn-print" style="display:none;" onclick="printLastTransaction()">
+🖨 Imprimer la transaction
+</button>
+
+
+<script src="data.js"></script>
+
+
+<script src="script.js"></script>
+</body>
+</html>
